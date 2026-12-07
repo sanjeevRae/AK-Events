@@ -2,8 +2,8 @@
 @import 'tailwindcss';
 
 :root {
-  --wine: #6b1f2a;
-  --wine-dark: #48131c;
+  --wine: #9e1230;
+  --wine-dark: #131f45;
   --gold: #c9a86a;
   --ivory: #faf8f5;
   --charcoal: #1c1c1c;
@@ -30,7 +30,8 @@
 .logo-button { background: none; border: 0; padding: 0; }
 .logo { display: flex; align-items: center; gap: 12px; color: var(--wine); text-align: left; }
 .logo-light { color: var(--white); }
-.logo-mark { width: 38px; height: 38px; border: 1px solid var(--gold); border-radius: 50% 50% 50% 6px; display: grid; place-items: center; font: 500 27px/1 var(--serif); transform: rotate(-8deg); }
+.logo-img { height: 46px; width: auto; }
+.about-logo { width: 250px; margin-top: 35px; }
 .logo > span:last-child { display: flex; flex-direction: column; line-height: 1; }
 .logo b { font: 600 24px/1 var(--serif); }
 .logo small { font: 500 7px/1 var(--sans); letter-spacing: .25em; margin-top: 5px; }
@@ -307,7 +308,7 @@
 .map-block strong { font: 500 22px var(--serif); }
 .map-arrow { margin-left: auto; }
 
-footer { background: #2b1116; color: white; padding: 80px clamp(24px, 7vw, 120px) 25px; }
+footer { background: #0d1730; color: white; padding: 80px clamp(24px, 7vw, 120px) 25px; }
 .footer-main { display: grid; grid-template-columns: 1fr 1.25fr .75fr; gap: 80px; padding-bottom: 65px; }
 .footer-brand > p { color: rgba(255,255,255,.55); font: italic 18px/1.5 var(--serif); max-width: 280px; margin: 25px 0; }
 .social-links { display: flex; gap: 10px; }
@@ -347,7 +348,7 @@ footer h4 { color: var(--gold); font-size: 8px; text-transform: uppercase; lette
   body { padding-bottom: 58px; }
   .header { height: 70px; padding: 0 18px; }
   .logo b { font-size: 21px; }
-  .logo-mark { width: 33px; height: 33px; font-size: 23px; }
+  .logo-img { height: 38px; }
   .nav-action { display: none; }
   .mobile-menu { top: 70px; height: calc(100vh - 70px); }
   .hero { min-height: 820px; align-items: end; padding-bottom: 120px; background-position: 58% center; }

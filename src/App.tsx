@@ -20,30 +20,30 @@ const images = {
 }
 
 const services = [
-  { title: 'Wedding Decoration', desc: 'Immersive settings that turn your wedding story into a world of its own.', image: images.hero },
-  { title: 'Engagement & Reception', desc: 'Refined stages, florals, and intimate details for your beautiful beginning.', image: images.stage },
-  { title: 'Birthday Celebrations', desc: 'Artful, joyful environments designed around the guest of honour.', image: images.floral },
-  { title: 'Corporate Events', desc: 'Polished brand experiences that feel memorable, elevated, and purposeful.', image: images.gala },
-  { title: 'Traditional Events', desc: 'Culturally rooted celebrations styled with care and contemporary elegance.', image: images.traditional },
-  { title: 'Custom Event Styling', desc: 'A fully bespoke concept created from your vision, venue, and personality.', image: images.green },
+  { title: 'Weddings & Celebrations', desc: 'Complete wedding planning and production, from the first idea to the final farewell.', image: images.hero },
+  { title: 'Corporate Events', desc: 'Conferences, launches, and brand experiences run with polish and precision.', image: images.gala },
+  { title: 'Concerts & Live Shows', desc: 'Stage, sound, and lights produced for nights Butwal and Nepal will not forget.', image: images.lights },
+  { title: 'Event Planning & Production', desc: 'End-to-end management: venue, stage, sound, lighting, decor, and show flow.', image: images.stage },
+  { title: 'Advertising & Branding', desc: 'Campaigns and promotions that put your brand in front of the right crowd.', image: images.modern },
+  { title: 'Decor & Styling', desc: 'Stages, florals, and settings styled to match your theme and your story.', image: images.floral },
 ]
 
 const projects = [
-  { id: 1, name: 'Royal Wedding Celebration', category: 'Weddings', location: 'Kathmandu', image: images.hero, tall: true },
-  { id: 2, name: 'An Evening in Bloom', category: 'Engagements', location: 'Lalitpur', image: images.stage },
-  { id: 3, name: 'The Marigold Vows', category: 'Traditional Events', location: 'Bhaktapur', image: images.traditional },
-  { id: 4, name: 'Champagne Garden', category: 'Weddings', location: 'Kathmandu', image: images.table },
-  { id: 5, name: 'Midnight Gala', category: 'Corporate Events', location: 'Soaltee, Kathmandu', image: images.gala, tall: true },
-  { id: 6, name: 'A Golden Beginning', category: 'Engagements', location: 'Kathmandu', image: images.ring },
-  { id: 7, name: 'Forest of Light', category: 'Birthdays', location: 'Godavari', image: images.green },
-  { id: 8, name: 'Heritage Romance', category: 'Traditional Events', location: 'Patan', image: images.couple, tall: true },
+  { id: 1, name: 'Grand Wedding Celebration', category: 'Weddings', location: 'Butwal', image: images.hero, tall: true },
+  { id: 2, name: 'An Evening in Bloom', category: 'Weddings', location: 'Bhairahawa', image: images.stage },
+  { id: 3, name: 'The Marigold Vows', category: 'Weddings', location: 'Butwal', image: images.traditional },
+  { id: 4, name: 'Garden Reception', category: 'Weddings', location: 'Pokhara', image: images.table },
+  { id: 5, name: 'Corporate Gala Night', category: 'Corporate Events', location: 'Butwal', image: images.gala, tall: true },
+  { id: 6, name: 'A Golden Beginning', category: 'Weddings', location: 'Kathmandu', image: images.ring },
+  { id: 7, name: 'Forest of Light', category: 'Live Shows', location: 'Butwal', image: images.green },
+  { id: 8, name: 'Heritage Romance', category: 'Weddings', location: 'Lumbini', image: images.couple, tall: true },
 ]
 
 const packages = [
-  { name: 'Essential', for: 'Intimate celebrations', desc: 'Thoughtful styling for smaller, meaningful gatherings.', items: ['Concept direction', 'Signature backdrop', 'Welcome styling', 'Basic florals', 'On-site setup'] },
-  { name: 'Classic', for: 'Engagements & receptions', desc: 'A complete visual story with polished, cohesive details.', items: ['Custom moodboard', 'Premium stage design', 'Guest table styling', 'Floral installations', 'Lighting coordination'], featured: true },
-  { name: 'Premium', for: 'Weddings & grand events', desc: 'A highly immersive environment, curated from entrance to stage.', items: ['Bespoke event concept', 'Venue-wide styling', 'Luxury florals', 'Custom structures', 'Dedicated design lead'] },
-  { name: 'Custom', for: 'One-of-a-kind visions', desc: 'No template. No limits. A celebration designed entirely around you.', items: ['Tailored scope', 'Multi-event styling', 'Destination planning', 'Custom fabrication', 'Full creative direction'] },
+  { name: 'Essential', for: 'Intimate celebrations', desc: 'Reliable planning and styling for smaller, meaningful gatherings.', items: ['Event concept', 'Stage & backdrop', 'Basic decor & florals', 'Sound setup', 'On-site coordination'] },
+  { name: 'Classic', for: 'Weddings & receptions', desc: 'A complete event, planned and produced end to end.', items: ['Full event planning', 'Premium stage design', 'Sound & lighting', 'Decor & floral styling', 'Guest management'], featured: true },
+  { name: 'Premium', for: 'Weddings & grand events', desc: 'A large-scale production, curated from entrance to stage.', items: ['Bespoke event concept', 'Venue-wide production', 'Concert-grade sound & light', 'Custom structures', 'Dedicated event lead'] },
+  { name: 'Custom', for: 'One-of-a-kind visions', desc: 'No template. No limits. An event designed entirely around you.', items: ['Tailored scope', 'Multi-day events', 'Anywhere in Nepal', 'Advertising & promotion', 'Full creative direction'] },
 ]
 
 function Icon({ name, size = 20 }: { name: string; size?: number }) {
@@ -64,7 +64,7 @@ function Icon({ name, size = 20 }: { name: string; size?: number }) {
 }
 
 function Logo({ light = false }: { light?: boolean }) {
-  return <div className={`logo ${light ? 'logo-light' : ''}`}><span className="logo-mark">P</span><span><b>Paauchha</b><small>DECOR & EVENTS</small></span></div>
+  return <div className={`logo ${light ? 'logo-light' : ''}`}><img className="logo-img" src="/ak-events-mark.png" alt="AK Events logo" /><span><b>AK Events</b><small>EVENTS & ADVERTISING</small></span></div>
 }
 
 function Button({ children, variant = 'primary', onClick, href }: { children: React.ReactNode; variant?: 'primary' | 'light' | 'outline'; onClick?: () => void; href?: string }) {
@@ -119,7 +119,7 @@ function SectionHeading({ eyebrow, title, intro, align = 'left' }: { eyebrow: st
 
 function PortfolioGrid({ limit }: { limit?: number }) {
   const [filter, setFilter] = useState('All')
-  const categories = ['All', 'Weddings', 'Engagements', 'Birthdays', 'Corporate Events', 'Traditional Events']
+  const categories = ['All', 'Weddings', 'Corporate Events', 'Live Shows']
   const visible = useMemo(() => projects.filter(project => filter === 'All' || project.category === filter).slice(0, limit), [filter, limit])
   return <>
     <div className="filters">{categories.map(category => <button className={filter === category ? 'active' : ''} onClick={() => setFilter(category)} key={category}>{category}</button>)}</div>
@@ -139,13 +139,13 @@ function HomePage() {
     <section className="hero" style={{ backgroundImage: `url(${images.hero})` }}>
       <div className="hero-overlay" />
       <div className="hero-content reveal">
-        <Eyebrow light>Kathmandu · Nepal</Eyebrow>
-        <h1>Turning Moments Into <em>Beautiful Memories</em></h1>
-        <p>Premium wedding and event decoration designed to make every celebration unforgettable.</p>
+        <Eyebrow light>Butwal · Across Nepal</Eyebrow>
+        <h1>Turning Moments Into <em>Unforgettable Events</em></h1>
+        <p>AK Events &amp; Advertising Pvt. Ltd. is an event planning and production company based in Butwal, creating weddings, corporate events, and live shows across Nepal.</p>
         <div className="hero-buttons"><Button variant="light" onClick={() => navigate('portfolio')}>Explore Our Work</Button><Button variant="outline" onClick={() => navigate('contact')}>Book a Consultation</Button></div>
       </div>
       <div className="scroll-cue"><span>Scroll to discover</span><i /></div>
-      <div className="hero-side">Weddings · Events · Celebrations</div>
+      <div className="hero-side">Dream · Plan · Design · Organize · Execute · Celebrate</div>
     </section>
 
     <section className="section intro-section">
@@ -155,13 +155,13 @@ function HomePage() {
       </div>
       <div className="intro-copy">
         <SectionHeading eyebrow="Our story" title="Every Celebration Deserves Something Extraordinary" />
-        <p className="lead">At Paauchha Decor, we believe celebrations should feel as beautiful as the memories they hold.</p>
-        <p>From intimate ceremonies to grand wedding evenings, our Kathmandu-based team blends thoughtful design, cultural detail, and modern artistry to create spaces that feel unmistakably yours.</p>
+        <p className="lead">At AK Events, we help you dream, plan, design, organize, and celebrate, without the stress.</p>
+        <p>From intimate ceremonies to grand wedding evenings and corporate stages, our Butwal-based team handles planning, production, decor, and advertising, and travels for events across Nepal.</p>
         <div className="stats">
-          <div><strong>100<span>+</span></strong><small>Events Designed</small></div>
-          <div><strong>50<span>+</span></strong><small>Happy Clients</small></div>
-          <div><strong>KT<span>M</span></strong><small>Kathmandu Based</small></div>
-          <div><strong>100<span>%</span></strong><small>Custom Styling</small></div>
+          <div><strong>But<span>wal</span></strong><small>Home Base</small></div>
+          <div><strong>All<span> Nepal</span></strong><small>Events Across the Country</small></div>
+          <div><strong>360<span>°</span></strong><small>Planning, Production & Ads</small></div>
+          <div><strong>9<span> steps</span></strong><small>Dream to Remember</small></div>
         </div>
         <button className="text-link" onClick={() => navigate('about')}>Discover our story <Icon name="arrow" size={18} /></button>
       </div>
@@ -190,8 +190,8 @@ function HomePage() {
       <div className="feature-copy">
         <Eyebrow>Case study · Wedding</Eyebrow>
         <h2>An Evening<br /><em>of Elegance</em></h2>
-        <div className="project-facts"><span><small>Event Type</small>Wedding</span><span><small>Location</small>Kathmandu</span><span><small>Style</small>Luxury Traditional</span></div>
-        <p>Layers of ivory, wine, and warm gold transformed this celebration into an intimate world of light and flowers—rooted in tradition, yet entirely modern.</p>
+        <div className="project-facts"><span><small>Event Type</small>Wedding</span><span><small>Location</small>Butwal</span><span><small>Style</small>Luxury Traditional</span></div>
+        <p>Layers of ivory, crimson, and warm gold transformed this Butwal celebration into an intimate world of light and flowers, rooted in tradition, yet entirely modern.</p>
         <button className="text-link light-link" onClick={() => window.location.hash = '#/portfolio/1'}>View full project <Icon name="arrow" size={18} /></button>
       </div>
     </section>
@@ -200,8 +200,8 @@ function HomePage() {
     <Testimonials />
 
     <section className="section social-section">
-      <div className="social-heading"><SectionHeading eyebrow="@paauchhadecor" title="Follow Our Latest Celebrations" /><Button variant="primary">Follow Paauchha Decor</Button></div>
-      <div className="social-grid">{[images.stage, images.ring, images.floral, images.traditional, images.table].map((image, index) => <div key={image} className={`social-image social-${index + 1}`}><img src={image} alt="Recent Paauchha Decor celebration" /><span><Icon name="instagram" /></span></div>)}</div>
+      <div className="social-heading"><SectionHeading eyebrow="@akevents.np" title="Follow Our Latest Celebrations" /><Button variant="primary" href="https://www.instagram.com/akevents.np">Follow AK Events</Button></div>
+      <div className="social-grid">{[images.stage, images.ring, images.floral, images.traditional, images.table].map((image, index) => <div key={image} className={`social-image social-${index + 1}`}><img src={image} alt="Recent AK Events celebration" /><span><Icon name="instagram" /></span></div>)}</div>
     </section>
     <FinalCta />
   </main>
@@ -209,22 +209,22 @@ function HomePage() {
 
 function WhyUs() {
   const features = [
-    ['spark', 'Creative & Custom Designs', 'Concepts shaped around your story, never copied from a template.'],
+    ['spark', 'Creative & Custom Concepts', 'Events shaped around your story, never copied from a template.'],
     ['heart', 'Personalized Experience', 'A warm, collaborative process from first conversation to final reveal.'],
-    ['flower', 'Premium Materials', 'Refined florals, fabrics, structures, and finishes selected with care.'],
+    ['flower', 'Full Production In-House', 'Stage, sound, lighting, decor, and advertising handled by one team.'],
     ['check', 'Attention to Detail', 'We obsess over the small touches that make the whole experience feel special.'],
   ]
   return <section className="section why-section">
-    <div className="why-intro"><SectionHeading eyebrow="The Paauchha promise" title="Why Celebrate With Us?" /><p>We combine creative instinct with thoughtful planning, so the experience feels effortless and the result feels extraordinary.</p></div>
+    <div className="why-intro"><SectionHeading eyebrow="The AK Events promise" title="Why Celebrate With Us?" /><p>We combine creative instinct with full in-house production, so the experience feels effortless and the result feels extraordinary.</p></div>
     <div className="why-grid">{features.map(([icon, title, text], index) => <div className="why-item" key={title}><span className="why-num">0{index + 1}</span><div className="why-icon"><Icon name={icon} size={25} /></div><h3>{title}</h3><p>{text}</p></div>)}</div>
   </section>
 }
 
 function Testimonials() {
   const reviews = [
-    { quote: 'Paauchha Decor transformed our wedding venue into something beyond our imagination. Every corner felt magical and deeply personal.', name: 'Anisha & Rohan', event: 'Wedding · Kathmandu', image: images.couple },
-    { quote: 'They understood our vision instantly. The entire experience was calm, thoughtful, and the final setup was absolutely breathtaking.', name: 'Sanjana Shrestha', event: 'Engagement · Lalitpur', image: images.ring },
-    { quote: 'From the first sketch to event day, every detail was handled with such creativity and care. Our guests are still talking about it.', name: 'Nima Lama', event: 'Anniversary · Kathmandu', image: images.traditional },
+    { quote: 'AK Events transformed our wedding venue into something beyond our imagination. Every corner felt magical and deeply personal.', name: 'Wedding Client', event: 'Wedding · Butwal', image: images.couple },
+    { quote: 'They understood our vision instantly. The entire experience was calm, thoughtful, and the final setup was absolutely breathtaking.', name: 'Engagement Client', event: 'Engagement · Bhairahawa', image: images.ring },
+    { quote: 'From the first plan to event day, every detail was handled with such creativity and care. Our guests are still talking about it.', name: 'Corporate Client', event: 'Corporate Event · Butwal', image: images.traditional },
   ]
   const [active, setActive] = useState(0)
   useEffect(() => {
@@ -256,7 +256,7 @@ function PageHero({ eyebrow, title, subtitle, image = images.hero }: { eyebrow: 
 }
 
 function PortfolioPage() {
-  return <main><PageHero eyebrow="Selected work · 2022—2025" title="Our Portfolio" subtitle="Explore the moments we’ve had the privilege to design." image={images.stage} /><section className="section portfolio-page"><SectionHeading eyebrow="A collection of moments" title="Celebrations, Beautifully Told" intro="Each event begins with a feeling. We translate it into colour, texture, light, and atmosphere." align="center" /><PortfolioGrid /></section><FinalCta /></main>
+  return <main><PageHero eyebrow="Selected work · Butwal & across Nepal" title="Our Portfolio" subtitle="Explore the moments we’ve had the privilege to design." image={images.stage} /><section className="section portfolio-page"><SectionHeading eyebrow="A collection of moments" title="Celebrations, Beautifully Told" intro="Each event begins with a feeling. We translate it into colour, texture, light, and atmosphere." align="center" /><PortfolioGrid /></section><FinalCta /></main>
 }
 
 function ProjectDetail({ id }: { id: number }) {
@@ -265,8 +265,8 @@ function ProjectDetail({ id }: { id: number }) {
     <section className="project-hero" style={{ backgroundImage: `url(${project.image})` }}><div className="hero-overlay" /><div><button className="back-link" onClick={() => navigate('portfolio')}>← Back to portfolio</button><Eyebrow light>{project.category} · {project.location}</Eyebrow><h1>{project.name}</h1></div></section>
     <section className="section project-story">
       <div><SectionHeading eyebrow="The story" title="A Celebration Written in Detail" /></div>
-      <div><p className="lead">A layered expression of romance, tradition, and modern luxury—designed to feel timeless from the very first arrival.</p><p>For this celebration, our team created a visual journey through sculptural florals, glowing candlelight, and heritage-inspired details. Every element was considered in relation to the venue, the rituals, and the couple’s personal story.</p></div>
-      <div className="project-facts dark"><span><small>Event Type</small>{project.category}</span><span><small>Location</small>{project.location}</span><span><small>Design Style</small>Luxury Editorial</span></div>
+      <div><p className="lead">A layered expression of romance, tradition, and modern luxury—designed to feel timeless from the very first arrival.</p><p>For this celebration, our team created a visual journey through sculptural florals, glowing candlelight, and heritage-inspired details. Every element was considered in relation to the venue, the rituals, and the client’s personal story.</p></div>
+      <div className="project-facts dark"><span><small>Event Type</small>{project.category}</span><span><small>Location</small>{project.location}</span><span><small>Design Style</small>Full Production</span></div>
     </section>
     <section className="project-gallery"><img src={project.image} alt={project.name} /><img src={images.table} alt="Reception details" /><img src={images.floral} alt="Floral event details" /><img src={images.ceremony} alt="Wedding ceremony" /></section>
     <section className="section related"><SectionHeading eyebrow="Continue exploring" title="Related Stories" /><div className="related-grid">{projects.filter(item => item.id !== project.id).slice(0, 3).map(item => <article onClick={() => window.location.hash = `#/portfolio/${item.id}`} key={item.id}><img src={item.image} alt={item.name} /><small>{item.category}</small><h3>{item.name}</h3></article>)}</div></section>
@@ -276,18 +276,18 @@ function ProjectDetail({ id }: { id: number }) {
 
 function ServicesPage() {
   return <main><PageHero eyebrow="What we do" title="Our Services" subtitle="Artful event styling, created with intention from first idea to final detail." image={images.green} />
-    <section className="section services-page-intro"><SectionHeading eyebrow="Designed around you" title="Not Just Decoration. An Entire Feeling." /><p>We create considered event environments that express your story. Every service is tailored to your occasion, your venue, and the way you want your guests to feel.</p></section>
+    <section className="section services-page-intro"><SectionHeading eyebrow="Designed around you" title="Not Just Decoration. An Entire Feeling." /><p>We plan and produce complete events that express your story. Every service is tailored to your occasion, your venue, and the way you want your guests to feel, in Butwal or anywhere in Nepal.</p></section>
     <section className="service-list">{services.map((service, index) => <article className="service-row" key={service.title}>
       <div className="service-row-image"><img src={service.image} alt={service.title} /><span>0{index + 1}</span></div>
-      <div className="service-row-content"><Eyebrow>Paauchha service</Eyebrow><h2>{service.title}</h2><p>{service.desc} Our team develops a complete visual direction and thoughtfully brings every layer together.</p><h4>What’s included</h4><ul><li><Icon name="check" />Creative concept & moodboard</li><li><Icon name="check" />Venue styling & installation</li><li><Icon name="check" />Florals, lighting & décor details</li><li><Icon name="check" />Event-day styling team</li></ul><Button onClick={() => navigate('contact')}>Enquire About This Service</Button></div>
+      <div className="service-row-content"><Eyebrow>AK Events service</Eyebrow><h2>{service.title}</h2><p>{service.desc} Our team develops a complete visual direction and thoughtfully brings every layer together.</p><h4>What’s included</h4><ul><li><Icon name="check" />Creative concept & planning</li><li><Icon name="check" />Stage, sound & lighting</li><li><Icon name="check" />Decor, florals & styling</li><li><Icon name="check" />Event-day production team</li></ul><Button onClick={() => navigate('contact')}>Enquire About This Service</Button></div>
     </article>)}</section><FinalCta /></main>
 }
 
 function AboutPage() {
-  return <main><PageHero eyebrow="The heart behind Paauchha" title="Our Story" subtitle="Creating beautiful celebrations, one story at a time." image={images.couple} />
-    <section className="section about-story"><div><SectionHeading eyebrow="How it began" title="Born From a Love for Meaningful Gatherings" /><p className="lead">Paauchha means guest—a word that sits at the heart of how we celebrate in Nepal.</p><p>We began with a simple belief: when people gather for life’s most meaningful moments, the setting should make them feel welcomed, moved, and remembered. What started as a passion for transforming family celebrations has grown into a creative studio trusted across Kathmandu.</p><p>Today, we bring together floral artistry, spatial design, cultural understanding, and meticulous planning to create celebrations that feel both elevated and deeply personal.</p></div><div className="about-collage"><img src={images.floral} alt="Floral styling details" /><img src={images.traditional} alt="Traditional Nepali celebration" /><span>Since<br /><strong>2019</strong></span></div></section>
-    <section className="values-section"><SectionHeading eyebrow="What guides us" title="Design With Meaning" align="center" /><div className="values-grid"><div><span>01</span><h3>Our Mission</h3><p>To turn every celebration into an immersive, personal experience through thoughtful design and heartfelt service.</p></div><div><span>02</span><h3>Our Vision</h3><p>To redefine event styling in Nepal by pairing world-class creative standards with the warmth of Nepali hospitality.</p></div><div><span>03</span><h3>Our Promise</h3><p>To listen deeply, create honestly, and care for every detail as if the celebration were our own.</p></div></div></section>
-    <section className="process-section section"><div className="process-image"><img src={images.stage} alt="Paauchha Decor creative work" /></div><div><SectionHeading eyebrow="Our creative process" title="From First Thought to Final Reveal" /><ol><li><span>01</span><div><h3>Listen & Discover</h3><p>We learn your story, style, priorities, and dreams for the day.</p></div></li><li><span>02</span><div><h3>Imagine & Design</h3><p>We build a visual world through concepts, palettes, materials, and details.</p></div></li><li><span>03</span><div><h3>Create & Refine</h3><p>Our team crafts and coordinates every element with precision.</p></div></li><li><span>04</span><div><h3>Style & Celebrate</h3><p>We bring it all to life, so you can be fully present in the moment.</p></div></li></ol></div></section><WhyUs /><FinalCta /></main>
+  return <main><PageHero eyebrow="The heart behind AK Events" title="Our Story" subtitle="Creating beautiful celebrations, one story at a time." image={images.couple} />
+    <section className="section about-story"><div><SectionHeading eyebrow="Who we are" title="Born From a Love for Meaningful Gatherings" /><p className="lead">AK Events &amp; Advertising Pvt. Ltd. is an event planning and production company based in Butwal, active across Nepal.</p><p>We began with a simple belief: when people gather for life’s most meaningful moments, everything should make them feel welcomed, moved, and remembered. From our home base in Butwal, we plan and produce weddings, corporate events, concerts, and celebrations of every kind.</p><p>Today, we bring together planning, stage and production, decor, and advertising under one team, so your event is handled end to end and feels both elevated and deeply personal.</p><img className="about-logo" src="/ak-events-logo.png" alt="AK Events & Advertising Pvt. Ltd. logo" /></div><div className="about-collage"><img src={images.floral} alt="Floral styling details" /><img src={images.traditional} alt="Traditional Nepali celebration" /><span>Based in<br /><strong>Butwal</strong></span></div></section>
+    <section className="values-section"><SectionHeading eyebrow="What guides us" title="Design With Meaning" align="center" /><div className="values-grid"><div><span>01</span><h3>Our Mission</h3><p>To turn every celebration into an immersive, personal experience through thoughtful planning, production, and heartfelt service.</p></div><div><span>02</span><h3>Our Vision</h3><p>To redefine event planning in Nepal by pairing world-class production standards with the warmth of Nepali hospitality.</p></div><div><span>03</span><h3>Our Promise</h3><p>To listen deeply, create honestly, and care for every detail as if the celebration were our own.</p></div></div></section>
+    <section className="process-section section"><div className="process-image"><img src={images.stage} alt="AK Events creative work" /></div><div><SectionHeading eyebrow="Our creative process" title="From First Thought to Final Reveal" /><ol><li><span>01</span><div><h3>Listen & Discover</h3><p>We learn your story, style, priorities, and dreams for the day.</p></div></li><li><span>02</span><div><h3>Imagine & Design</h3><p>We build a visual world through concepts, palettes, materials, and details.</p></div></li><li><span>03</span><div><h3>Create & Refine</h3><p>Our team crafts and coordinates every element with precision.</p></div></li><li><span>04</span><div><h3>Execute & Celebrate</h3><p>We manage the show on the day, so you can be fully present in the moment.</p></div></li></ol></div></section><WhyUs /><FinalCta /></main>
 }
 
 function PackagesPage() {
@@ -304,33 +304,33 @@ function ContactPage() {
   return <main><PageHero eyebrow="Begin your celebration" title="Let’s Talk" subtitle="Tell us your vision. We’ll help make it memorable." image={images.lights} />
     <section className="section contact-layout">
       <div className="contact-copy"><SectionHeading eyebrow="Plan your event" title="Something Beautiful Starts Here" /><p>Share a few details about your celebration. Our team will get back to you within 1–2 business days to begin shaping your event.</p>
-        <div className="contact-cards"><a href="tel:+9779700068148"><Icon name="phone" size={24} /><span><small>Call or email us</small>+977-9700068148<br />paauchhadecor@gmail.com</span></a><a href="https://maps.google.com/?q=Sahayoginagar+Koteshwor+Kathmandu+Nepal" target="_blank" rel="noreferrer"><Icon name="map" size={24} /><span><small>Visit us</small>Sahayoginagar, Koteshwor<br />Kathmandu, Nepal</span></a></div>
-        <a className="whatsapp-card" href="https://wa.me/9779700068148" target="_blank" rel="noreferrer"><span>Prefer a quick conversation?</span><strong>Chat with us on WhatsApp <Icon name="arrow" size={17} /></strong></a>
+        <div className="contact-cards"><a href="tel:+9779856017947"><Icon name="phone" size={24} /><span><small>Call or email us</small>+977 985-6017947<br />+977 986-7467220<br />akeventsnepal@gmail.com</span></a><a href="https://maps.google.com/?q=Butwal+Rupandehi+Nepal" target="_blank" rel="noreferrer"><Icon name="map" size={24} /><span><small>Visit us</small>Butwal, Rupandehi<br />Nepal · Events across Nepal</span></a></div>
+        <a className="whatsapp-card" href="https://wa.me/9779856017947" target="_blank" rel="noreferrer"><span>Prefer a quick conversation?</span><strong>Chat with us on WhatsApp <Icon name="arrow" size={17} /></strong></a>
       </div>
       <form className="contact-form" onSubmit={event => { event.preventDefault(); setSent(true) }}>
         {sent ? <div className="form-success"><div><Icon name="check" size={32} /></div><h3>Thank you for sharing your vision.</h3><p>Your enquiry is ready. We’ll be in touch soon to begin the conversation.</p><Button onClick={() => setSent(false)}>Send Another Enquiry</Button></div> : <>
           <div className="form-heading"><span>Event Enquiry</span><small>All fields marked * are required</small></div>
-          <div className="form-grid"><label>Full Name *<input required placeholder="Your full name" /></label><label>Phone Number *<input required type="tel" placeholder="+977" /></label><label>Email Address<input type="email" placeholder="you@email.com" /></label><label>Event Type *<select required defaultValue=""><option value="" disabled>Select event type</option><option>Wedding</option><option>Engagement & Reception</option><option>Birthday</option><option>Corporate Event</option><option>Traditional Event</option><option>Other</option></select></label><label>Event Date<input type="date" /></label><label>Event Location<input placeholder="Venue or city" /></label><label className="full">Estimated Budget<select defaultValue=""><option value="" disabled>Select a range</option><option>Under NPR 1 Lakh</option><option>NPR 1–3 Lakh</option><option>NPR 3–5 Lakh</option><option>NPR 5 Lakh+</option><option>Not sure yet</option></select></label><label className="full">Tell Us About Your Event *<textarea required rows={5} placeholder="Share your vision, guest count, style, and anything else you'd like us to know..." /></label></div>
+          <div className="form-grid"><label>Full Name *<input required placeholder="Your full name" /></label><label>Phone Number *<input required type="tel" placeholder="+977" /></label><label>Email Address<input type="email" placeholder="you@email.com" /></label><label>Event Type *<select required defaultValue=""><option value="" disabled>Select event type</option><option>Wedding</option><option>Engagement & Reception</option><option>Birthday</option><option>Corporate Event</option><option>Concert / Live Show</option><option>Advertising</option><option>Other</option></select></label><label>Event Date<input type="date" /></label><label>Event Location<input placeholder="Venue or city" /></label><label className="full">Estimated Budget<select defaultValue=""><option value="" disabled>Select a range</option><option>Under NPR 1 Lakh</option><option>NPR 1–3 Lakh</option><option>NPR 3–5 Lakh</option><option>NPR 5 Lakh+</option><option>Not sure yet</option></select></label><label className="full">Tell Us About Your Event *<textarea required rows={5} placeholder="Share your vision, guest count, style, and anything else you'd like us to know..." /></label></div>
           <Button>Send Event Enquiry</Button>
         </>}
       </form>
     </section>
-    <a className="map-block" href="https://maps.google.com/?q=Sahayoginagar+Koteshwor+Kathmandu+Nepal" target="_blank" rel="noreferrer"><div className="map-pattern" /><div><Icon name="map" size={30} /><span><small>Our studio</small><strong>Sahayoginagar, Koteshwor</strong>Kathmandu, Nepal</span><span className="map-arrow"><Icon name="arrow" /></span></div></a>
+    <a className="map-block" href="https://maps.google.com/?q=Butwal+Rupandehi+Nepal" target="_blank" rel="noreferrer"><div className="map-pattern" /><div><Icon name="map" size={30} /><span><small>Our home base</small><strong>Butwal, Rupandehi</strong>Nepal · Events across Nepal</span><span className="map-arrow"><Icon name="arrow" /></span></div></a>
   </main>
 }
 
 function Footer() {
   return <footer>
-    <div className="footer-main"><div className="footer-brand"><Logo light /><p>Creating meaningful spaces for life’s most beautiful celebrations.</p><div className="social-links"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="TikTok">tk</a><a href="https://wa.me/9779700068148" aria-label="WhatsApp">wa</a></div></div>
-      <div className="footer-links"><div><h4>Explore</h4>{(['home', 'about', 'services', 'portfolio', 'packages', 'contact'] as Page[]).map(item => <button onClick={() => navigate(item)} key={item}>{item === 'about' ? 'About Us' : item}</button>)}</div><div><h4>Services</h4><button onClick={() => navigate('services')}>Wedding Decoration</button><button onClick={() => navigate('services')}>Engagements</button><button onClick={() => navigate('services')}>Corporate Events</button><button onClick={() => navigate('services')}>Custom Styling</button></div></div>
-      <div className="footer-contact"><h4>Let’s create together</h4><a href="tel:+9779700068148">+977-9700068148</a><a href="mailto:paauchhadecor@gmail.com">paauchhadecor@gmail.com</a><p>Sahayoginagar, Koteshwor<br />Kathmandu, Nepal</p><button onClick={() => navigate('contact')}>Start a conversation <Icon name="arrow" size={18} /></button></div>
+    <div className="footer-main"><div className="footer-brand"><Logo light /><p>Event planning and production from Butwal, for celebrations across Nepal.</p><div className="social-links"><a href="#" aria-label="Facebook">f</a><a href="https://www.instagram.com/akevents.np" target="_blank" rel="noreferrer" aria-label="Instagram">ig</a><a href="#" aria-label="TikTok">tk</a><a href="https://wa.me/9779856017947" aria-label="WhatsApp">wa</a></div></div>
+      <div className="footer-links"><div><h4>Explore</h4>{(['home', 'about', 'services', 'portfolio', 'packages', 'contact'] as Page[]).map(item => <button onClick={() => navigate(item)} key={item}>{item === 'about' ? 'About Us' : item}</button>)}</div><div><h4>Services</h4><button onClick={() => navigate('services')}>Weddings & Celebrations</button><button onClick={() => navigate('services')}>Corporate Events</button><button onClick={() => navigate('services')}>Concerts & Live Shows</button><button onClick={() => navigate('services')}>Advertising & Branding</button></div></div>
+      <div className="footer-contact"><h4>Let’s create together</h4><a href="tel:+9779856017947">+977 985-6017947</a><a href="tel:+9779867467220">+977 986-7467220</a><a href="mailto:akeventsnepal@gmail.com">akeventsnepal@gmail.com</a><p>Butwal, Rupandehi<br />Nepal</p><button onClick={() => navigate('contact')}>Start a conversation <Icon name="arrow" size={18} /></button></div>
     </div>
-    <div className="footer-bottom"><span>© 2025 Paauchha Decor. All rights reserved.</span><span>Made with care in Kathmandu.</span></div>
+    <div className="footer-bottom"><span>© 2026 AK Events &amp; Advertising Pvt. Ltd. All rights reserved.</span><span>Made with care in Butwal.</span></div>
   </footer>
 }
 
 function MobileCta() {
-  return <div className="mobile-cta"><a href="https://wa.me/9779700068148">WhatsApp Us</a><button onClick={() => navigate('contact')}>Book Now</button></div>
+  return <div className="mobile-cta"><a href="https://wa.me/9779856017947">WhatsApp Us</a><button onClick={() => navigate('contact')}>Book Now</button></div>
 }
 
 function App() {

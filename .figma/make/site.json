@@ -1,11 +1,17 @@
 {
-  "title": "paauchha decor",
-  "description": "Explore luxury wedding and event decoration services, portfolios, and packages, then connect with Paauchha Decor to plan a memorable celebration in Kathmandu.",
+  "title": "AK Events & Advertising Pvt. Ltd.",
+  "description": "AK Events & Advertising Pvt. Ltd. is an event planning and production company based in Butwal, active across Nepal: weddings, corporate events, concerts, live shows, and advertising. Call +977 985-6017947 or +977 986-7467220.",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "openGraph": {
+    "image": "/ak-events-logo.png"
   }
 }
